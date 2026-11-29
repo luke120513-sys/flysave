@@ -16,7 +16,7 @@
         "airline": "IT",
         "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 8247,
+        "price_twd": 8348,
         "return_date": "2027-01-08",
         "transfers": 0
       }
@@ -71,12 +71,12 @@
     ],
     "KHH-NRT": [
       {
-        "airline": "FD",
-        "date": "2026-11-29",
+        "airline": "IT",
+        "date": "2026-11-30",
         "found_at": "",
-        "price_twd": 10864,
-        "return_date": "2026-12-02",
-        "transfers": 0
+        "price_twd": 12166,
+        "return_date": "2026-12-03",
+        "transfers": 1
       },
       {
         "airline": "GK",
@@ -175,11 +175,11 @@
     ],
     "TPE-KIX": [
       {
-        "airline": "MM",
-        "date": "2026-12-23",
+        "airline": "GK",
+        "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6730,
-        "return_date": "2027-01-20",
+        "price_twd": 6700,
+        "return_date": "2027-01-06",
         "transfers": 0
       }
     ],
@@ -258,5 +258,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-28T16:05:57Z"
+  "updated_at": "2026-11-29T03:37:56Z"
 }
