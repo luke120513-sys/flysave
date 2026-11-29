@@ -14,10 +14,10 @@
     "KHH-FUK": [
       {
         "airline": "IT",
-        "date": "2026-12-30",
+        "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 8348,
-        "return_date": "2027-01-08",
+        "price_twd": 8438,
+        "return_date": "2027-01-05",
         "transfers": 0
       }
     ],
@@ -74,9 +74,9 @@
         "airline": "IT",
         "date": "2026-11-30",
         "found_at": "",
-        "price_twd": 12166,
+        "price_twd": 12749,
         "return_date": "2026-12-03",
-        "transfers": 1
+        "transfers": 3
       },
       {
         "airline": "GK",
@@ -90,10 +90,10 @@
     "KHH-OKA": [
       {
         "airline": "IT",
-        "date": "2026-12-17",
+        "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 4944,
-        "return_date": "2027-01-06",
+        "price_twd": 5285,
+        "return_date": "2027-01-08",
         "transfers": 0
       }
     ],
@@ -137,10 +137,10 @@
     ],
     "TPE-FUK": [
       {
-        "airline": "IT",
+        "airline": "AK",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 6235,
+        "price_twd": 6634,
         "return_date": "2027-01-07",
         "transfers": 0
       }
@@ -194,14 +194,6 @@
       }
     ],
     "TPE-NRT": [
-      {
-        "airline": "VZ",
-        "date": "2026-11-29",
-        "found_at": "",
-        "price_twd": 11195,
-        "return_date": "2026-12-04",
-        "transfers": 1
-      },
       {
         "airline": "TR",
         "date": "2026-12-28",
@@ -258,5 +250,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-29T03:37:56Z"
+  "updated_at": "2026-11-29T16:09:21Z"
 }
