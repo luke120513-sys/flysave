@@ -43,12 +43,12 @@
     ],
     "KHH-KIX": [
       {
-        "airline": "AK",
+        "airline": "IT",
         "date": "2026-11-30",
         "found_at": "",
-        "price_twd": 10534,
+        "price_twd": 11138,
         "return_date": "2026-12-03",
-        "transfers": 0
+        "transfers": 1
       },
       {
         "airline": "AK",
@@ -62,9 +62,9 @@
     "KHH-MFM": [
       {
         "airline": "NX",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "found_at": "",
-        "price_twd": 7437,
+        "price_twd": 8011,
         "return_date": "2026-12-09",
         "transfers": 0
       }
@@ -175,11 +175,11 @@
     ],
     "TPE-KIX": [
       {
-        "airline": "GK",
-        "date": "2026-12-27",
+        "airline": "MM",
+        "date": "2026-12-23",
         "found_at": "",
-        "price_twd": 6700,
-        "return_date": "2027-01-06",
+        "price_twd": 6730,
+        "return_date": "2027-01-20",
         "transfers": 0
       }
     ],
@@ -214,19 +214,19 @@
       },
       {
         "airline": "IT",
-        "date": "2026-12-13",
+        "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 4845,
-        "return_date": "2026-12-17",
+        "price_twd": 4949,
+        "return_date": "2027-01-09",
         "transfers": 0
       }
     ],
     "TPE-PUS": [
       {
-        "airline": "LJ",
+        "airline": "IT",
         "date": "2026-11-30",
         "found_at": "",
-        "price_twd": 6057,
+        "price_twd": 7095,
         "return_date": "2026-12-01",
         "transfers": 0
       },
@@ -250,5 +250,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-29T16:09:21Z"
+  "updated_at": "2026-11-30T04:05:39Z"
 }
