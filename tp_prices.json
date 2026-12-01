@@ -4,9 +4,9 @@
     "KHH-BKK": [
       {
         "airline": "SL",
-        "date": "2026-12-04",
+        "date": "2026-12-18",
         "found_at": "",
-        "price_twd": 5900,
+        "price_twd": 6486,
         "return_date": "2026-12-21",
         "transfers": 0
       }
@@ -16,7 +16,7 @@
         "airline": "IT",
         "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 7509,
+        "price_twd": 7505,
         "return_date": "2027-01-08",
         "transfers": 0
       },
@@ -42,7 +42,7 @@
         "airline": "UO",
         "date": "2027-01-22",
         "found_at": "",
-        "price_twd": 4568,
+        "price_twd": 4565,
         "return_date": "2027-02-14",
         "transfers": 0
       }
@@ -57,12 +57,12 @@
         "transfers": 1
       },
       {
-        "airline": "UO",
-        "date": "2027-01-27",
+        "airline": "TW",
+        "date": "2027-01-06",
         "found_at": "",
-        "price_twd": 10455,
-        "return_date": "2027-02-01",
-        "transfers": 1
+        "price_twd": 10043,
+        "return_date": "2027-01-10",
+        "transfers": 0
       }
     ],
     "KHH-KIX": [
@@ -78,7 +78,7 @@
         "airline": "MM",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 8545,
+        "price_twd": 8541,
         "return_date": "2027-01-09",
         "transfers": 0
       }
@@ -96,10 +96,10 @@
     "KHH-NRT": [
       {
         "airline": "GK",
-        "date": "2026-12-02",
+        "date": "2026-12-12",
         "found_at": "",
-        "price_twd": 8201,
-        "return_date": "2026-12-09",
+        "price_twd": 8762,
+        "return_date": "2026-12-15",
         "transfers": 0
       },
       {
@@ -124,20 +124,12 @@
         "airline": "IT",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 4459,
+        "price_twd": 4664,
         "return_date": "2027-01-15",
         "transfers": 0
       }
     ],
     "KHH-PUS": [
-      {
-        "airline": "7C",
-        "date": "2026-12-17",
-        "found_at": "",
-        "price_twd": 8108,
-        "return_date": "2026-12-21",
-        "transfers": 0
-      },
       {
         "airline": "IT",
         "date": "2027-01-25",
@@ -188,7 +180,7 @@
         "airline": "IT",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 6507,
+        "price_twd": 6504,
         "return_date": "2027-01-07",
         "transfers": 0
       },
@@ -224,7 +216,7 @@
         "airline": "ZE",
         "date": "2026-12-14",
         "found_at": "",
-        "price_twd": 6453,
+        "price_twd": 6450,
         "return_date": "2026-12-15",
         "transfers": 0
       },
@@ -250,7 +242,7 @@
         "airline": "MM",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 8052,
+        "price_twd": 8048,
         "return_date": "2027-01-10",
         "transfers": 0
       }
@@ -286,7 +278,7 @@
         "airline": "IT",
         "date": "2027-01-06",
         "found_at": "",
-        "price_twd": 9236,
+        "price_twd": 9231,
         "return_date": "2027-01-11",
         "transfers": 1
       }
@@ -296,16 +288,16 @@
         "airline": "IT",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 4798,
+        "price_twd": 4796,
         "return_date": "2027-01-09",
         "transfers": 0
       },
       {
-        "airline": "VZ",
+        "airline": "IT",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 4634,
-        "return_date": "2027-01-09",
+        "price_twd": 4657,
+        "return_date": "2027-01-15",
         "transfers": 0
       }
     ],
@@ -329,12 +321,12 @@
     ],
     "TPE-SGN": [
       {
-        "airline": "VJ",
-        "date": "2026-12-01",
+        "airline": "9G",
+        "date": "2026-12-14",
         "found_at": "",
-        "price_twd": 6030,
-        "return_date": "2026-12-05",
-        "transfers": 0
+        "price_twd": 6675,
+        "return_date": "2026-12-18",
+        "transfers": 1
       },
       {
         "airline": "VJ",
@@ -346,5 +338,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-30T20:07:47Z"
+  "updated_at": "2026-12-01T11:40:59Z"
 }
