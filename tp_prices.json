@@ -136,7 +136,7 @@
         "airline": "VJ",
         "date": "2026-12-12",
         "found_at": "",
-        "price_twd": 6974,
+        "price_twd": 6975,
         "return_date": "2026-12-19",
         "transfers": 0
       },
@@ -180,7 +180,7 @@
         "airline": "AK",
         "date": "2027-01-12",
         "found_at": "",
-        "price_twd": 6932,
+        "price_twd": 6933,
         "return_date": "2027-01-14",
         "transfers": 0
       }
@@ -316,7 +316,7 @@
         "airline": "VJ",
         "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 10608,
+        "price_twd": 10610,
         "return_date": "2027-01-03",
         "transfers": 0
       },
@@ -324,11 +324,11 @@
         "airline": "VJ",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 7416,
+        "price_twd": 7417,
         "return_date": "2027-01-08",
         "transfers": 0
       }
     ]
   },
-  "updated_at": "2026-12-04T22:26:26Z"
+  "updated_at": "2026-12-05T04:11:41Z"
 }
