@@ -59,10 +59,10 @@
     ],
     "KHH-KIX": [
       {
-        "airline": "MM",
-        "date": "2026-12-27",
+        "airline": "AK",
+        "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 6968,
+        "price_twd": 7335,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -134,10 +134,10 @@
     "KHH-SGN": [
       {
         "airline": "VJ",
-        "date": "2026-12-12",
+        "date": "2026-12-20",
         "found_at": "",
-        "price_twd": 6975,
-        "return_date": "2026-12-19",
+        "price_twd": 6372,
+        "return_date": "2026-12-24",
         "transfers": 0
       },
       {
@@ -224,10 +224,10 @@
     "TPE-KIX": [
       {
         "airline": "MM",
-        "date": "2026-12-16",
+        "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6512,
-        "return_date": "2026-12-22",
+        "price_twd": 6727,
+        "return_date": "2027-01-06",
         "transfers": 0
       },
       {
@@ -252,10 +252,10 @@
     "TPE-NRT": [
       {
         "airline": "TR",
-        "date": "2026-12-16",
+        "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 9445,
-        "return_date": "2026-12-20",
+        "price_twd": 8872,
+        "return_date": "2027-01-02",
         "transfers": 0
       },
       {
@@ -322,5 +322,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-06T03:47:43Z"
+  "updated_at": "2026-12-06T16:17:30Z"
 }
