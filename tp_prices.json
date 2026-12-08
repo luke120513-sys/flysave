@@ -41,23 +41,15 @@
     ],
     "KHH-ICN": [
       {
-        "airline": "TW",
-        "date": "2027-01-06",
+        "airline": "UO",
+        "date": "2027-01-28",
         "found_at": "",
-        "price_twd": 10046,
-        "return_date": "2027-01-10",
-        "transfers": 0
+        "price_twd": 10730,
+        "return_date": "2027-02-01",
+        "transfers": 1
       }
     ],
     "KHH-KIX": [
-      {
-        "airline": "AK",
-        "date": "2026-12-29",
-        "found_at": "",
-        "price_twd": 8103,
-        "return_date": "2027-01-05",
-        "transfers": 0
-      },
       {
         "airline": "AK",
         "date": "2027-01-05",
@@ -105,11 +97,11 @@
         "transfers": 0
       },
       {
-        "airline": "IT",
-        "date": "2027-01-05",
+        "airline": "GK",
+        "date": "2027-01-03",
         "found_at": "",
-        "price_twd": 4664,
-        "return_date": "2027-01-15",
+        "price_twd": 5072,
+        "return_date": "2027-01-08",
         "transfers": 0
       }
     ],
@@ -253,11 +245,11 @@
     ],
     "TPE-OKA": [
       {
-        "airline": "IT",
-        "date": "2026-12-28",
+        "airline": "MM",
+        "date": "2026-12-13",
         "found_at": "",
-        "price_twd": 4796,
-        "return_date": "2027-01-09",
+        "price_twd": 4945,
+        "return_date": "2026-12-17",
         "transfers": 0
       },
       {
@@ -306,5 +298,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-07T20:40:58Z"
+  "updated_at": "2026-12-08T08:06:41Z"
 }
