@@ -1,23 +1,14 @@
 {
   "currency": "TWD",
   "routes": {
-    "KHH-BKK": [
-      {
-        "airline": "SL",
-        "date": "2026-12-11",
-        "found_at": "",
-        "price_twd": 9662,
-        "return_date": "2026-12-17",
-        "transfers": 0
-      }
-    ],
+    "KHH-BKK": [],
     "KHH-FUK": [
       {
         "airline": "IT",
-        "date": "2026-12-30",
+        "date": "2026-12-18",
         "found_at": "",
-        "price_twd": 8006,
-        "return_date": "2027-01-08",
+        "price_twd": 9025,
+        "return_date": "2026-12-23",
         "transfers": 0
       },
       {
@@ -42,21 +33,21 @@
     "KHH-ICN": [
       {
         "airline": "UO",
-        "date": "2027-01-28",
+        "date": "2027-01-12",
         "found_at": "",
-        "price_twd": 10730,
-        "return_date": "2027-02-01",
+        "price_twd": 10787,
+        "return_date": "2027-01-16",
         "transfers": 1
       }
     ],
     "KHH-KIX": [
       {
-        "airline": "UO",
-        "date": "2027-01-18",
+        "airline": "MM",
+        "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 11464,
-        "return_date": "2027-01-23",
-        "transfers": 1
+        "price_twd": 8692,
+        "return_date": "2027-01-09",
+        "transfers": 0
       }
     ],
     "KHH-MFM": [
@@ -71,11 +62,11 @@
     ],
     "KHH-NRT": [
       {
-        "airline": "GK",
+        "airline": "FD",
         "date": "2026-12-10",
         "found_at": "",
-        "price_twd": 8502,
-        "return_date": "2026-12-17",
+        "price_twd": 9623,
+        "return_date": "2026-12-13",
         "transfers": 0
       },
       {
@@ -89,11 +80,11 @@
     ],
     "KHH-OKA": [
       {
-        "airline": "GK",
-        "date": "2026-12-30",
+        "airline": "IT",
+        "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 5752,
-        "return_date": "2027-01-06",
+        "price_twd": 7923,
+        "return_date": "2027-01-04",
         "transfers": 0
       },
       {
@@ -105,16 +96,7 @@
         "transfers": 0
       }
     ],
-    "KHH-PUS": [
-      {
-        "airline": "7C",
-        "date": "2027-01-01",
-        "found_at": "",
-        "price_twd": 9533,
-        "return_date": "2027-01-31",
-        "transfers": 0
-      }
-    ],
+    "KHH-PUS": [],
     "KHH-SGN": [
       {
         "airline": "VJ",
@@ -128,9 +110,9 @@
     "TPE-BKK": [
       {
         "airline": "VZ",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "found_at": "",
-        "price_twd": 9476,
+        "price_twd": 9676,
         "return_date": "2026-12-13",
         "transfers": 0
       },
@@ -172,9 +154,9 @@
       },
       {
         "airline": "UO",
-        "date": "2027-01-15",
+        "date": "2027-01-14",
         "found_at": "",
-        "price_twd": 4335,
+        "price_twd": 4259,
         "return_date": "2027-01-17",
         "transfers": 0
       }
@@ -189,12 +171,12 @@
         "transfers": 0
       },
       {
-        "airline": "SC",
-        "date": "2027-01-15",
+        "airline": "TR",
+        "date": "2027-01-06",
         "found_at": "",
-        "price_twd": 8675,
-        "return_date": "2027-01-22",
-        "transfers": 1
+        "price_twd": 8736,
+        "return_date": "2027-01-11",
+        "transfers": 0
       }
     ],
     "TPE-KIX": [
@@ -202,7 +184,7 @@
         "airline": "AK",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6857,
+        "price_twd": 6643,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -235,11 +217,11 @@
         "transfers": 0
       },
       {
-        "airline": "VZ",
-        "date": "2027-01-14",
+        "airline": "IT",
+        "date": "2027-01-07",
         "found_at": "",
-        "price_twd": 9131,
-        "return_date": "2027-01-20",
+        "price_twd": 8030,
+        "return_date": "2027-01-11",
         "transfers": 1
       }
     ],
@@ -290,5 +272,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-09T01:15:00Z"
+  "updated_at": "2026-12-09T22:16:23Z"
 }
