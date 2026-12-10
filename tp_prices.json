@@ -4,38 +4,29 @@
     "KHH-BKK": [],
     "KHH-FUK": [
       {
-        "airline": "IT",
-        "date": "2026-12-18",
-        "found_at": "",
-        "price_twd": 9025,
-        "return_date": "2026-12-23",
-        "transfers": 0
-      },
-      {
-        "airline": "IT",
-        "date": "2027-01-05",
-        "found_at": "",
-        "price_twd": 10211,
-        "return_date": "2027-01-08",
-        "transfers": 0
-      }
-    ],
-    "KHH-HKG": [
-      {
         "airline": "UO",
-        "date": "2026-12-10",
+        "date": "2027-01-15",
         "found_at": "",
-        "price_twd": 4282,
-        "return_date": "2026-12-14",
-        "transfers": 0
+        "price_twd": 11480,
+        "return_date": "2027-01-20",
+        "transfers": 1
       }
     ],
+    "KHH-HKG": [],
     "KHH-ICN": [
+      {
+        "airline": "IT",
+        "date": "2026-12-13",
+        "found_at": "",
+        "price_twd": 10353,
+        "return_date": "2026-12-15",
+        "transfers": 1
+      },
       {
         "airline": "UO",
         "date": "2027-01-12",
         "found_at": "",
-        "price_twd": 10787,
+        "price_twd": 10783,
         "return_date": "2027-01-16",
         "transfers": 1
       }
@@ -45,28 +36,19 @@
         "airline": "MM",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 8692,
+        "price_twd": 8688,
         "return_date": "2027-01-09",
         "transfers": 0
       }
     ],
-    "KHH-MFM": [
-      {
-        "airline": "BR",
-        "date": "2026-12-11",
-        "found_at": "",
-        "price_twd": 7703,
-        "return_date": "2026-12-14",
-        "transfers": 0
-      }
-    ],
+    "KHH-MFM": [],
     "KHH-NRT": [
       {
-        "airline": "FD",
-        "date": "2026-12-10",
+        "airline": "GK",
+        "date": "2026-12-17",
         "found_at": "",
-        "price_twd": 9623,
-        "return_date": "2026-12-13",
+        "price_twd": 9237,
+        "return_date": "2026-12-20",
         "transfers": 0
       },
       {
@@ -89,10 +71,10 @@
       },
       {
         "airline": "GK",
-        "date": "2027-01-03",
+        "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 5072,
-        "return_date": "2027-01-08",
+        "price_twd": 13187,
+        "return_date": "2027-01-31",
         "transfers": 0
       }
     ],
@@ -130,7 +112,7 @@
         "airline": "IT",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 8004,
+        "price_twd": 7656,
         "return_date": "2027-01-01",
         "transfers": 0
       },
@@ -145,18 +127,18 @@
     ],
     "TPE-HKG": [
       {
-        "airline": "UO",
-        "date": "2026-12-21",
+        "airline": "HB",
+        "date": "2026-12-11",
         "found_at": "",
-        "price_twd": 5026,
-        "return_date": "2027-01-19",
+        "price_twd": 5538,
+        "return_date": "2026-12-13",
         "transfers": 0
       },
       {
         "airline": "UO",
         "date": "2027-01-14",
         "found_at": "",
-        "price_twd": 4259,
+        "price_twd": 4258,
         "return_date": "2027-01-17",
         "transfers": 0
       }
@@ -184,16 +166,16 @@
         "airline": "AK",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6643,
+        "price_twd": 6640,
         "return_date": "2027-01-06",
         "transfers": 0
       },
       {
         "airline": "AK",
-        "date": "2027-01-05",
+        "date": "2027-01-08",
         "found_at": "",
-        "price_twd": 7839,
-        "return_date": "2027-01-10",
+        "price_twd": 8130,
+        "return_date": "2027-01-11",
         "transfers": 0
       }
     ],
@@ -209,10 +191,10 @@
     ],
     "TPE-NRT": [
       {
-        "airline": "TR",
+        "airline": "SL",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 7930,
+        "price_twd": 8519,
         "return_date": "2027-01-01",
         "transfers": 0
       },
@@ -220,7 +202,7 @@
         "airline": "IT",
         "date": "2027-01-07",
         "found_at": "",
-        "price_twd": 8030,
+        "price_twd": 8028,
         "return_date": "2027-01-11",
         "transfers": 1
       }
@@ -255,10 +237,10 @@
     ],
     "TPE-SGN": [
       {
-        "airline": "VJ",
+        "airline": "BR",
         "date": "2026-12-10",
         "found_at": "",
-        "price_twd": 6824,
+        "price_twd": 10549,
         "return_date": "2026-12-24",
         "transfers": 0
       },
@@ -272,5 +254,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-09T22:16:23Z"
+  "updated_at": "2026-12-10T11:12:45Z"
 }
