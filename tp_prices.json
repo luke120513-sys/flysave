@@ -100,14 +100,6 @@
     ],
     "TPE-BKK": [
       {
-        "airline": "VZ",
-        "date": "2026-12-31",
-        "found_at": "",
-        "price_twd": 10426,
-        "return_date": "2027-01-04",
-        "transfers": 0
-      },
-      {
         "airline": "SL",
         "date": "2027-01-08",
         "found_at": "",
@@ -190,14 +182,6 @@
     ],
     "TPE-MFM": [
       {
-        "airline": "BR",
-        "date": "2026-12-18",
-        "found_at": "",
-        "price_twd": 8099,
-        "return_date": "2026-12-22",
-        "transfers": 0
-      },
-      {
         "airline": "JX",
         "date": "2027-01-18",
         "found_at": "",
@@ -244,23 +228,31 @@
     ],
     "TPE-PUS": [
       {
-        "airline": "BX",
-        "date": "2026-12-25",
+        "airline": "LJ",
+        "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 9885,
-        "return_date": "2026-12-27",
+        "price_twd": 6744,
+        "return_date": "2026-12-31",
         "transfers": 0
       },
       {
         "airline": "ZE",
-        "date": "2027-01-05",
+        "date": "2027-01-09",
         "found_at": "",
-        "price_twd": 5785,
-        "return_date": "2027-01-09",
+        "price_twd": 6187,
+        "return_date": "2027-01-15",
         "transfers": 0
       }
     ],
     "TPE-SGN": [
+      {
+        "airline": "VJ",
+        "date": "2026-12-29",
+        "found_at": "",
+        "price_twd": 6441,
+        "return_date": "2026-12-31",
+        "transfers": 0
+      },
       {
         "airline": "VJ",
         "date": "2027-01-01",
@@ -271,5 +263,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-12T07:34:18Z"
+  "updated_at": "2026-12-13T05:54:17Z"
 }
