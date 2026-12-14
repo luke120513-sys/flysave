@@ -12,13 +12,22 @@
         "transfers": 1
       }
     ],
-    "KHH-HKG": [],
+    "KHH-HKG": [
+      {
+        "airline": "UO",
+        "date": "2026-12-15",
+        "found_at": "",
+        "price_twd": 4526,
+        "return_date": "2026-12-16",
+        "transfers": 0
+      }
+    ],
     "KHH-ICN": [
       {
         "airline": "MF",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 16550,
+        "price_twd": 15149,
         "return_date": "2027-01-03",
         "transfers": 1
       },
@@ -81,12 +90,12 @@
     ],
     "KHH-PUS": [
       {
-        "airline": "IT",
-        "date": "2027-01-11",
+        "airline": "7C",
+        "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 7767,
-        "return_date": "2027-01-15",
-        "transfers": 1
+        "price_twd": 6906,
+        "return_date": "2027-01-08",
+        "transfers": 0
       }
     ],
     "KHH-SGN": [
@@ -129,11 +138,11 @@
     ],
     "TPE-HKG": [
       {
-        "airline": "UO",
-        "date": "2026-12-14",
+        "airline": "HB",
+        "date": "2026-12-19",
         "found_at": "",
-        "price_twd": 5178,
-        "return_date": "2026-12-16",
+        "price_twd": 6714,
+        "return_date": "2026-12-20",
         "transfers": 0
       },
       {
@@ -147,11 +156,11 @@
     ],
     "TPE-ICN": [
       {
-        "airline": "ZE",
-        "date": "2026-12-14",
+        "airline": "KE",
+        "date": "2026-12-21",
         "found_at": "",
-        "price_twd": 5670,
-        "return_date": "2026-12-21",
+        "price_twd": 9191,
+        "return_date": "2026-12-22",
         "transfers": 0
       },
       {
@@ -182,6 +191,14 @@
       }
     ],
     "TPE-MFM": [
+      {
+        "airline": "NX",
+        "date": "2026-12-23",
+        "found_at": "",
+        "price_twd": 7861,
+        "return_date": "2026-12-28",
+        "transfers": 0
+      },
       {
         "airline": "JX",
         "date": "2027-01-18",
@@ -264,5 +281,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-13T22:45:10Z"
+  "updated_at": "2026-12-14T10:37:43Z"
 }
