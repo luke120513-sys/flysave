@@ -6,7 +6,7 @@
         "airline": "FD",
         "date": "2027-01-10",
         "found_at": "",
-        "price_twd": 6184,
+        "price_twd": 6183,
         "return_date": "2027-01-14",
         "transfers": 0
       }
@@ -84,7 +84,7 @@
         "airline": "7C",
         "date": "2026-12-18",
         "found_at": "",
-        "price_twd": 7920,
+        "price_twd": 7918,
         "return_date": "2026-12-22",
         "transfers": 0
       },
@@ -112,7 +112,7 @@
         "airline": "9G",
         "date": "2026-12-18",
         "found_at": "",
-        "price_twd": 9231,
+        "price_twd": 9229,
         "return_date": "2027-01-01",
         "transfers": 1
       },
@@ -138,7 +138,7 @@
         "airline": "IT",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 6184,
+        "price_twd": 6183,
         "return_date": "2027-01-10",
         "transfers": 0
       }
@@ -184,7 +184,7 @@
         "airline": "SL",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6987,
+        "price_twd": 6947,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -225,11 +225,11 @@
         "transfers": 0
       },
       {
-        "airline": "MM",
-        "date": "2027-01-15",
+        "airline": "IT",
+        "date": "2027-01-17",
         "found_at": "",
-        "price_twd": 9364,
-        "return_date": "2027-01-18",
+        "price_twd": 10074,
+        "return_date": "2027-01-21",
         "transfers": 1
       }
     ],
@@ -288,5 +288,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-16T22:34:19Z"
+  "updated_at": "2026-12-17T03:09:20Z"
 }
