@@ -33,6 +33,14 @@
     ],
     "KHH-KIX": [
       {
+        "airline": "MM",
+        "date": "2026-12-25",
+        "found_at": "",
+        "price_twd": 10986,
+        "return_date": "2026-12-29",
+        "transfers": 0
+      },
+      {
         "airline": "IT",
         "date": "2027-01-12",
         "found_at": "",
@@ -130,7 +138,7 @@
         "airline": "IT",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 6923,
+        "price_twd": 6924,
         "return_date": "2027-01-01",
         "transfers": 0
       },
@@ -148,7 +156,7 @@
         "airline": "HB",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 5700,
+        "price_twd": 5701,
         "return_date": "2026-12-29",
         "transfers": 0
       },
@@ -184,7 +192,7 @@
         "airline": "SL",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6956,
+        "price_twd": 6957,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -282,11 +290,11 @@
         "airline": "VJ",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 6252,
-        "return_date": "2027-01-08",
+        "price_twd": 8209,
+        "return_date": "2027-01-04",
         "transfers": 0
       }
     ]
   },
-  "updated_at": "2026-12-17T14:07:52Z"
+  "updated_at": "2026-12-17T19:40:57Z"
 }
