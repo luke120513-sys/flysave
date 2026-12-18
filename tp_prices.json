@@ -61,11 +61,11 @@
     ],
     "KHH-NRT": [
       {
-        "airline": "IT",
-        "date": "2026-12-27",
+        "airline": "GK",
+        "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 9518,
-        "return_date": "2026-12-30",
+        "price_twd": 9370,
+        "return_date": "2027-01-06",
         "transfers": 0
       },
       {
@@ -90,14 +90,6 @@
     "KHH-PUS": [
       {
         "airline": "7C",
-        "date": "2026-12-18",
-        "found_at": "",
-        "price_twd": 7918,
-        "return_date": "2026-12-22",
-        "transfers": 0
-      },
-      {
-        "airline": "7C",
         "date": "2027-01-05",
         "found_at": "",
         "price_twd": 6905,
@@ -117,10 +109,10 @@
     ],
     "TPE-BKK": [
       {
-        "airline": "9G",
-        "date": "2026-12-18",
+        "airline": "CX",
+        "date": "2026-12-25",
         "found_at": "",
-        "price_twd": 9229,
+        "price_twd": 9341,
         "return_date": "2027-01-01",
         "transfers": 1
       },
@@ -272,7 +264,7 @@
         "airline": "ZE",
         "date": "2027-01-09",
         "found_at": "",
-        "price_twd": 6061,
+        "price_twd": 6231,
         "return_date": "2027-01-15",
         "transfers": 0
       }
@@ -290,11 +282,11 @@
         "airline": "VJ",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 6358,
+        "price_twd": 6364,
         "return_date": "2027-01-08",
         "transfers": 0
       }
     ]
   },
-  "updated_at": "2026-12-18T02:03:20Z"
+  "updated_at": "2026-12-18T13:44:31Z"
 }
