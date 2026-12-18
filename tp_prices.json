@@ -64,7 +64,7 @@
         "airline": "GK",
         "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 9370,
+        "price_twd": 9356,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -97,16 +97,7 @@
         "transfers": 0
       }
     ],
-    "KHH-SGN": [
-      {
-        "airline": "CX",
-        "date": "2027-01-28",
-        "found_at": "",
-        "price_twd": 13525,
-        "return_date": "2027-02-17",
-        "transfers": 1
-      }
-    ],
+    "KHH-SGN": [],
     "TPE-BKK": [
       {
         "airline": "CX",
@@ -117,11 +108,11 @@
         "transfers": 1
       },
       {
-        "airline": "SL",
-        "date": "2027-01-17",
+        "airline": "VZ",
+        "date": "2027-01-08",
         "found_at": "",
-        "price_twd": 6945,
-        "return_date": "2027-01-22",
+        "price_twd": 7055,
+        "return_date": "2027-01-10",
         "transfers": 0
       }
     ],
@@ -264,7 +255,7 @@
         "airline": "ZE",
         "date": "2027-01-09",
         "found_at": "",
-        "price_twd": 6231,
+        "price_twd": 6221,
         "return_date": "2027-01-15",
         "transfers": 0
       }
@@ -282,11 +273,11 @@
         "airline": "VJ",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 6364,
+        "price_twd": 6354,
         "return_date": "2027-01-08",
         "transfers": 0
       }
     ]
   },
-  "updated_at": "2026-12-18T13:44:31Z"
+  "updated_at": "2026-12-18T19:38:28Z"
 }
