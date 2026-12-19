@@ -126,10 +126,10 @@
         "transfers": 0
       },
       {
-        "airline": "IT",
+        "airline": "AK",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 6183,
+        "price_twd": 8214,
         "return_date": "2027-01-10",
         "transfers": 0
       }
@@ -279,5 +279,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-19T13:04:08Z"
+  "updated_at": "2026-12-19T19:03:40Z"
 }
