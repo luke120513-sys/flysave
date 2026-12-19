@@ -15,11 +15,11 @@
     "KHH-HKG": [],
     "KHH-ICN": [
       {
-        "airline": "MF",
-        "date": "2026-12-27",
+        "airline": "NX",
+        "date": "2026-12-21",
         "found_at": "",
-        "price_twd": 15147,
-        "return_date": "2027-01-03",
+        "price_twd": 13231,
+        "return_date": "2026-12-26",
         "transfers": 1
       },
       {
@@ -64,7 +64,7 @@
         "airline": "GK",
         "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 9356,
+        "price_twd": 9358,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -172,10 +172,10 @@
     ],
     "TPE-KIX": [
       {
-        "airline": "SL",
+        "airline": "VZ",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6956,
+        "price_twd": 6458,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -255,7 +255,7 @@
         "airline": "ZE",
         "date": "2027-01-09",
         "found_at": "",
-        "price_twd": 6221,
+        "price_twd": 6223,
         "return_date": "2027-01-15",
         "transfers": 0
       }
@@ -273,11 +273,11 @@
         "airline": "VJ",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 6354,
+        "price_twd": 6356,
         "return_date": "2027-01-08",
         "transfers": 0
       }
     ]
   },
-  "updated_at": "2026-12-18T19:38:28Z"
+  "updated_at": "2026-12-19T01:58:10Z"
 }
