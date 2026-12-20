@@ -82,8 +82,8 @@
         "airline": "IT",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 8298,
-        "return_date": "2027-01-04",
+        "price_twd": 13817,
+        "return_date": "2027-01-03",
         "transfers": 0
       }
     ],
@@ -279,5 +279,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-20T13:10:01Z"
+  "updated_at": "2026-12-20T19:14:01Z"
 }
