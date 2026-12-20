@@ -72,7 +72,7 @@
         "airline": "FD",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 9776,
+        "price_twd": 9731,
         "return_date": "2027-01-06",
         "transfers": 0
       }
@@ -154,11 +154,11 @@
     ],
     "TPE-ICN": [
       {
-        "airline": "BR",
-        "date": "2026-12-22",
+        "airline": "LJ",
+        "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 11037,
-        "return_date": "2026-12-31",
+        "price_twd": 9493,
+        "return_date": "2026-12-29",
         "transfers": 0
       },
       {
@@ -216,12 +216,12 @@
         "transfers": 0
       },
       {
-        "airline": "MM",
-        "date": "2027-01-01",
+        "airline": "VZ",
+        "date": "2027-01-12",
         "found_at": "",
-        "price_twd": 10030,
-        "return_date": "2027-01-04",
-        "transfers": 0
+        "price_twd": 9092,
+        "return_date": "2027-01-23",
+        "transfers": 1
       }
     ],
     "TPE-OKA": [
@@ -235,39 +235,39 @@
       },
       {
         "airline": "VZ",
-        "date": "2027-01-02",
+        "date": "2027-01-10",
         "found_at": "",
-        "price_twd": 4405,
-        "return_date": "2027-01-14",
+        "price_twd": 4637,
+        "return_date": "2027-01-15",
         "transfers": 0
       }
     ],
     "TPE-PUS": [
       {
-        "airline": "LJ",
-        "date": "2026-12-27",
+        "airline": "ZE",
+        "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 6744,
-        "return_date": "2026-12-31",
+        "price_twd": 5810,
+        "return_date": "2026-12-29",
         "transfers": 0
       },
       {
-        "airline": "ZE",
-        "date": "2027-01-09",
+        "airline": "LJ",
+        "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 6223,
-        "return_date": "2027-01-15",
+        "price_twd": 5372,
+        "return_date": "2027-01-06",
         "transfers": 0
       }
     ],
     "TPE-SGN": [
       {
-        "airline": "VJ",
-        "date": "2026-12-29",
+        "airline": "CX",
+        "date": "2026-12-25",
         "found_at": "",
-        "price_twd": 6441,
-        "return_date": "2026-12-31",
-        "transfers": 0
+        "price_twd": 9661,
+        "return_date": "2027-01-03",
+        "transfers": 1
       },
       {
         "airline": "VJ",
@@ -279,5 +279,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-20T01:47:09Z"
+  "updated_at": "2026-12-20T13:10:01Z"
 }
