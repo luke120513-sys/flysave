@@ -12,14 +12,23 @@
       }
     ],
     "KHH-FUK": [],
-    "KHH-HKG": [],
-    "KHH-ICN": [
+    "KHH-HKG": [
       {
         "airline": "UO",
-        "date": "2027-01-11",
+        "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 11374,
-        "return_date": "2027-01-14",
+        "price_twd": 8248,
+        "return_date": "2027-01-04",
+        "transfers": 0
+      }
+    ],
+    "KHH-ICN": [
+      {
+        "airline": "NX",
+        "date": "2027-01-03",
+        "found_at": "",
+        "price_twd": 12264,
+        "return_date": "2027-01-05",
         "transfers": 1
       }
     ],
@@ -33,11 +42,11 @@
         "transfers": 0
       },
       {
-        "airline": "IT",
-        "date": "2027-01-12",
+        "airline": "UO",
+        "date": "2027-01-22",
         "found_at": "",
-        "price_twd": 10315,
-        "return_date": "2027-01-16",
+        "price_twd": 10838,
+        "return_date": "2027-01-29",
         "transfers": 1
       }
     ],
@@ -71,7 +80,16 @@
       }
     ],
     "KHH-PUS": [],
-    "KHH-SGN": [],
+    "KHH-SGN": [
+      {
+        "airline": "Z2",
+        "date": "2027-01-21",
+        "found_at": "",
+        "price_twd": 8216,
+        "return_date": "2027-01-25",
+        "transfers": 1
+      }
+    ],
     "TPE-BKK": [
       {
         "airline": "SL",
@@ -136,11 +154,11 @@
         "transfers": 0
       },
       {
-        "airline": "TR",
-        "date": "2027-01-06",
+        "airline": "IT",
+        "date": "2027-01-04",
         "found_at": "",
-        "price_twd": 6868,
-        "return_date": "2027-01-19",
+        "price_twd": 7818,
+        "return_date": "2027-01-10",
         "transfers": 0
       }
     ],
@@ -149,7 +167,7 @@
         "airline": "SL",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6343,
+        "price_twd": 6361,
         "return_date": "2027-01-06",
         "transfers": 0
       }
@@ -203,7 +221,7 @@
         "airline": "VZ",
         "date": "2027-01-10",
         "found_at": "",
-        "price_twd": 4637,
+        "price_twd": 4539,
         "return_date": "2027-01-15",
         "transfers": 0
       }
@@ -245,5 +263,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-22T03:46:50Z"
+  "updated_at": "2026-12-22T14:53:42Z"
 }
