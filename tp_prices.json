@@ -47,7 +47,7 @@
         "airline": "FD",
         "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 9167,
+        "price_twd": 9163,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -65,7 +65,7 @@
         "airline": "SL",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 12516,
+        "price_twd": 12511,
         "return_date": "2027-01-03",
         "transfers": 0
       }
@@ -158,7 +158,7 @@
         "airline": "VZ",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6682,
+        "price_twd": 6680,
         "return_date": "2027-01-06",
         "transfers": 0
       },
@@ -166,7 +166,7 @@
         "airline": "HX",
         "date": "2027-01-25",
         "found_at": "",
-        "price_twd": 11212,
+        "price_twd": 11208,
         "return_date": "2027-02-01",
         "transfers": 1
       }
@@ -230,7 +230,7 @@
         "airline": "ZE",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 5557,
+        "price_twd": 5555,
         "return_date": "2027-01-06",
         "transfers": 0
       }
@@ -246,5 +246,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T14:45:17Z"
+  "updated_at": "2026-12-23T20:32:39Z"
 }
