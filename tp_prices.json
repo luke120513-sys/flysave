@@ -17,18 +17,18 @@
         "airline": "UO",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 8248,
+        "price_twd": 8247,
         "return_date": "2027-01-04",
         "transfers": 0
       }
     ],
     "KHH-ICN": [
       {
-        "airline": "NX",
-        "date": "2027-01-03",
+        "airline": "UO",
+        "date": "2027-01-28",
         "found_at": "",
-        "price_twd": 12264,
-        "return_date": "2027-01-05",
+        "price_twd": 10677,
+        "return_date": "2027-02-01",
         "transfers": 1
       }
     ],
@@ -71,10 +71,10 @@
     ],
     "KHH-OKA": [
       {
-        "airline": "IT",
+        "airline": "SL",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 13817,
+        "price_twd": 12519,
         "return_date": "2027-01-03",
         "transfers": 0
       }
@@ -85,7 +85,7 @@
         "airline": "Z2",
         "date": "2027-01-21",
         "found_at": "",
-        "price_twd": 8216,
+        "price_twd": 8215,
         "return_date": "2027-01-25",
         "transfers": 1
       }
@@ -167,9 +167,17 @@
         "airline": "SL",
         "date": "2026-12-27",
         "found_at": "",
-        "price_twd": 6361,
+        "price_twd": 6360,
         "return_date": "2027-01-06",
         "transfers": 0
+      },
+      {
+        "airline": "HX",
+        "date": "2027-01-25",
+        "found_at": "",
+        "price_twd": 11214,
+        "return_date": "2027-02-01",
+        "transfers": 1
       }
     ],
     "TPE-MFM": [
@@ -210,18 +218,18 @@
     ],
     "TPE-OKA": [
       {
-        "airline": "MM",
-        "date": "2026-12-27",
+        "airline": "VZ",
+        "date": "2026-12-23",
         "found_at": "",
-        "price_twd": 5398,
-        "return_date": "2027-01-01",
+        "price_twd": 6425,
+        "return_date": "2026-12-25",
         "transfers": 0
       },
       {
         "airline": "VZ",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 4672,
+        "price_twd": 4671,
         "return_date": "2027-01-09",
         "transfers": 0
       }
@@ -263,5 +271,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-22T20:45:56Z"
+  "updated_at": "2026-12-23T03:13:58Z"
 }
