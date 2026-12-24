@@ -25,14 +25,6 @@
     ],
     "KHH-KIX": [
       {
-        "airline": "MM",
-        "date": "2026-12-25",
-        "found_at": "",
-        "price_twd": 10984,
-        "return_date": "2026-12-29",
-        "transfers": 0
-      },
-      {
         "airline": "UO",
         "date": "2027-01-22",
         "found_at": "",
@@ -47,7 +39,7 @@
         "airline": "FD",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9151,
+        "price_twd": 9142,
         "return_date": "2027-01-07",
         "transfers": 0
       },
@@ -55,7 +47,7 @@
         "airline": "GK",
         "date": "2027-01-08",
         "found_at": "",
-        "price_twd": 9498,
+        "price_twd": 9489,
         "return_date": "2027-01-11",
         "transfers": 0
       }
@@ -114,7 +106,7 @@
         "airline": "HB",
         "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 5352,
+        "price_twd": 5346,
         "return_date": "2026-12-31",
         "transfers": 0
       },
@@ -177,7 +169,7 @@
         "airline": "FD",
         "date": "2027-01-13",
         "found_at": "",
-        "price_twd": 7968,
+        "price_twd": 7960,
         "return_date": "2027-01-20",
         "transfers": 1
       }
@@ -195,7 +187,7 @@
         "airline": "MM",
         "date": "2027-01-10",
         "found_at": "",
-        "price_twd": 4592,
+        "price_twd": 4587,
         "return_date": "2027-01-15",
         "transfers": 0
       }
@@ -229,5 +221,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-24T14:45:34Z"
+  "updated_at": "2026-12-24T20:31:55Z"
 }
