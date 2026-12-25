@@ -23,23 +23,23 @@
         "transfers": 1
       }
     ],
-    "KHH-KIX": [
+    "KHH-KIX": [],
+    "KHH-MFM": [
       {
-        "airline": "UO",
-        "date": "2027-01-22",
+        "airline": "NX",
+        "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 10838,
-        "return_date": "2027-01-29",
-        "transfers": 1
+        "price_twd": 6530,
+        "return_date": "2026-12-30",
+        "transfers": 0
       }
     ],
-    "KHH-MFM": [],
     "KHH-NRT": [
       {
         "airline": "FD",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9142,
+        "price_twd": 9141,
         "return_date": "2027-01-07",
         "transfers": 0
       },
@@ -94,6 +94,14 @@
     "TPE-FUK": [
       {
         "airline": "AK",
+        "date": "2026-12-28",
+        "found_at": "",
+        "price_twd": 8811,
+        "return_date": "2027-01-01",
+        "transfers": 0
+      },
+      {
+        "airline": "AK",
         "date": "2027-01-05",
         "found_at": "",
         "price_twd": 7398,
@@ -106,7 +114,7 @@
         "airline": "HB",
         "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 5346,
+        "price_twd": 5181,
         "return_date": "2026-12-31",
         "transfers": 0
       },
@@ -155,7 +163,16 @@
         "transfers": 1
       }
     ],
-    "TPE-MFM": [],
+    "TPE-MFM": [
+      {
+        "airline": "MF",
+        "date": "2026-12-29",
+        "found_at": "",
+        "price_twd": 8118,
+        "return_date": "2026-12-31",
+        "transfers": 1
+      }
+    ],
     "TPE-NRT": [
       {
         "airline": "MM",
@@ -169,7 +186,7 @@
         "airline": "FD",
         "date": "2027-01-13",
         "found_at": "",
-        "price_twd": 7960,
+        "price_twd": 7959,
         "return_date": "2027-01-20",
         "transfers": 1
       }
@@ -210,16 +227,7 @@
         "transfers": 0
       }
     ],
-    "TPE-SGN": [
-      {
-        "airline": "VJ",
-        "date": "2027-01-01",
-        "found_at": "",
-        "price_twd": 6356,
-        "return_date": "2027-01-08",
-        "transfers": 0
-      }
-    ]
+    "TPE-SGN": []
   },
-  "updated_at": "2026-12-24T20:31:55Z"
+  "updated_at": "2026-12-25T02:58:05Z"
 }
