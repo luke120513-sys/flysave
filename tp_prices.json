@@ -137,11 +137,11 @@
         "transfers": 0
       },
       {
-        "airline": "IT",
-        "date": "2027-01-04",
+        "airline": "TR",
+        "date": "2027-01-12",
         "found_at": "",
-        "price_twd": 7818,
-        "return_date": "2027-01-10",
+        "price_twd": 8334,
+        "return_date": "2027-01-16",
         "transfers": 0
       }
     ],
@@ -155,12 +155,12 @@
         "transfers": 0
       },
       {
-        "airline": "HX",
-        "date": "2027-01-25",
+        "airline": "AK",
+        "date": "2027-01-15",
         "found_at": "",
-        "price_twd": 11211,
-        "return_date": "2027-02-01",
-        "transfers": 1
+        "price_twd": 8316,
+        "return_date": "2027-01-20",
+        "transfers": 0
       }
     ],
     "TPE-MFM": [
@@ -193,14 +193,6 @@
     ],
     "TPE-OKA": [
       {
-        "airline": "NU",
-        "date": "2026-12-25",
-        "found_at": "",
-        "price_twd": 13348,
-        "return_date": "2026-12-27",
-        "transfers": 0
-      },
-      {
         "airline": "MM",
         "date": "2027-01-10",
         "found_at": "",
@@ -229,5 +221,5 @@
     ],
     "TPE-SGN": []
   },
-  "updated_at": "2026-12-25T02:58:05Z"
+  "updated_at": "2026-12-25T14:39:19Z"
 }
