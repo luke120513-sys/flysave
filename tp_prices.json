@@ -96,7 +96,7 @@
         "airline": "AK",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 8811,
+        "price_twd": 8953,
         "return_date": "2027-01-01",
         "transfers": 0
       },
@@ -219,7 +219,16 @@
         "transfers": 0
       }
     ],
-    "TPE-SGN": []
+    "TPE-SGN": [
+      {
+        "airline": "VN",
+        "date": "2027-01-01",
+        "found_at": "",
+        "price_twd": 7425,
+        "return_date": "2027-01-08",
+        "transfers": 0
+      }
+    ]
   },
-  "updated_at": "2026-12-25T14:39:19Z"
+  "updated_at": "2026-12-25T20:29:08Z"
 }
