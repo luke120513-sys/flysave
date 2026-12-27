@@ -101,12 +101,12 @@
         "transfers": 0
       },
       {
-        "airline": "TW",
-        "date": "2027-01-10",
+        "airline": "IT",
+        "date": "2027-01-04",
         "found_at": "",
-        "price_twd": 8308,
-        "return_date": "2027-01-12",
-        "transfers": 1
+        "price_twd": 7934,
+        "return_date": "2027-01-07",
+        "transfers": 0
       }
     ],
     "TPE-HKG": [
@@ -129,14 +129,6 @@
     ],
     "TPE-ICN": [
       {
-        "airline": "LJ",
-        "date": "2026-12-28",
-        "found_at": "",
-        "price_twd": 9493,
-        "return_date": "2026-12-29",
-        "transfers": 0
-      },
-      {
         "airline": "TR",
         "date": "2027-01-12",
         "found_at": "",
@@ -146,14 +138,6 @@
       }
     ],
     "TPE-KIX": [
-      {
-        "airline": "CX",
-        "date": "2026-12-27",
-        "found_at": "",
-        "price_twd": 8671,
-        "return_date": "2027-01-06",
-        "transfers": 0
-      },
       {
         "airline": "AK",
         "date": "2027-01-15",
@@ -211,11 +195,11 @@
     ],
     "TPE-PUS": [
       {
-        "airline": "ZE",
-        "date": "2026-12-28",
+        "airline": "7C",
+        "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 5810,
-        "return_date": "2026-12-29",
+        "price_twd": 6945,
+        "return_date": "2027-01-02",
         "transfers": 0
       },
       {
@@ -238,5 +222,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T02:24:35Z"
+  "updated_at": "2026-12-27T14:22:26Z"
 }
