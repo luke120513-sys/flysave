@@ -54,12 +54,12 @@
     ],
     "KHH-OKA": [
       {
-        "airline": "IT",
+        "airline": "TW",
         "date": "2026-12-28",
         "found_at": "",
-        "price_twd": 9044,
+        "price_twd": 9081,
         "return_date": "2026-12-31",
-        "transfers": 0
+        "transfers": 1
       }
     ],
     "KHH-PUS": [],
@@ -222,5 +222,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-27T19:34:36Z"
+  "updated_at": "2026-12-28T02:45:09Z"
 }
