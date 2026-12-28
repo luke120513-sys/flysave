@@ -2,7 +2,16 @@
   "currency": "TWD",
   "routes": {
     "KHH-BKK": [],
-    "KHH-FUK": [],
+    "KHH-FUK": [
+      {
+        "airline": "IT",
+        "date": "2027-01-01",
+        "found_at": "",
+        "price_twd": 9010,
+        "return_date": "2027-01-06",
+        "transfers": 0
+      }
+    ],
     "KHH-HKG": [
       {
         "airline": "UO",
@@ -24,23 +33,14 @@
       }
     ],
     "KHH-KIX": [],
-    "KHH-MFM": [
-      {
-        "airline": "NX",
-        "date": "2026-12-28",
-        "found_at": "",
-        "price_twd": 6429,
-        "return_date": "2026-12-30",
-        "transfers": 0
-      }
-    ],
+    "KHH-MFM": [],
     "KHH-NRT": [
       {
         "airline": "FD",
-        "date": "2026-12-31",
+        "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 9141,
-        "return_date": "2027-01-07",
+        "price_twd": 8433,
+        "return_date": "2027-01-05",
         "transfers": 0
       },
       {
@@ -54,12 +54,12 @@
     ],
     "KHH-OKA": [
       {
-        "airline": "TW",
-        "date": "2026-12-28",
+        "airline": "SL",
+        "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9081,
-        "return_date": "2026-12-31",
-        "transfers": 1
+        "price_twd": 12454,
+        "return_date": "2027-01-03",
+        "transfers": 0
       }
     ],
     "KHH-PUS": [],
@@ -75,12 +75,12 @@
     ],
     "TPE-BKK": [
       {
-        "airline": "SL",
-        "date": "2026-12-31",
+        "airline": "CX",
+        "date": "2026-12-30",
         "found_at": "",
-        "price_twd": 8759,
-        "return_date": "2027-01-01",
-        "transfers": 0
+        "price_twd": 10973,
+        "return_date": "2027-01-06",
+        "transfers": 1
       },
       {
         "airline": "VZ",
@@ -94,10 +94,10 @@
     "TPE-FUK": [
       {
         "airline": "AK",
-        "date": "2026-12-28",
+        "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 8953,
-        "return_date": "2027-01-01",
+        "price_twd": 10603,
+        "return_date": "2027-01-04",
         "transfers": 0
       },
       {
@@ -158,19 +158,19 @@
       },
       {
         "airline": "NX",
-        "date": "2027-01-10",
+        "date": "2027-01-11",
         "found_at": "",
-        "price_twd": 6666,
+        "price_twd": 6616,
         "return_date": "2027-01-19",
         "transfers": 0
       }
     ],
     "TPE-NRT": [
       {
-        "airline": "MM",
+        "airline": "SL",
         "date": "2026-12-29",
         "found_at": "",
-        "price_twd": 7775,
+        "price_twd": 8424,
         "return_date": "2027-01-05",
         "transfers": 0
       },
@@ -188,7 +188,7 @@
         "airline": "VZ",
         "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 4671,
+        "price_twd": 4731,
         "return_date": "2027-01-09",
         "transfers": 0
       }
@@ -222,5 +222,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T02:45:09Z"
+  "updated_at": "2026-12-28T17:38:36Z"
 }
