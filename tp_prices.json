@@ -7,7 +7,7 @@
         "airline": "IT",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 9008,
+        "price_twd": 7977,
         "return_date": "2027-01-06",
         "transfers": 0
       }
@@ -17,8 +17,8 @@
         "airline": "UO",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 8052,
-        "return_date": "2027-01-04",
+        "price_twd": 7580,
+        "return_date": "2027-01-03",
         "transfers": 0
       }
     ],
@@ -30,8 +30,8 @@
         "airline": "FD",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9141,
-        "return_date": "2027-01-07",
+        "price_twd": 9687,
+        "return_date": "2027-01-05",
         "transfers": 0
       },
       {
@@ -48,7 +48,7 @@
         "airline": "SL",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 12322,
+        "price_twd": 12357,
         "return_date": "2027-01-03",
         "transfers": 0
       }
@@ -104,19 +104,19 @@
         "airline": "UO",
         "date": "2027-01-14",
         "found_at": "",
-        "price_twd": 4498,
+        "price_twd": 4336,
         "return_date": "2027-01-17",
         "transfers": 0
       }
     ],
     "TPE-ICN": [
       {
-        "airline": "TR",
-        "date": "2027-01-12",
+        "airline": "HX",
+        "date": "2027-01-23",
         "found_at": "",
-        "price_twd": 8334,
-        "return_date": "2027-01-16",
-        "transfers": 0
+        "price_twd": 11043,
+        "return_date": "2027-01-26",
+        "transfers": 1
       }
     ],
     "TPE-KIX": [
@@ -144,7 +144,7 @@
         "airline": "GK",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9473,
+        "price_twd": 9497,
         "return_date": "2027-01-01",
         "transfers": 0
       },
@@ -169,14 +169,6 @@
     ],
     "TPE-PUS": [
       {
-        "airline": "BX",
-        "date": "2026-12-30",
-        "found_at": "",
-        "price_twd": 9922,
-        "return_date": "2027-01-02",
-        "transfers": 0
-      },
-      {
         "airline": "ZE",
         "date": "2027-01-05",
         "found_at": "",
@@ -196,5 +188,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-30T03:24:37Z"
+  "updated_at": "2026-12-30T14:58:15Z"
 }
