@@ -7,7 +7,7 @@
         "airline": "IT",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 7969,
+        "price_twd": 7967,
         "return_date": "2027-01-06",
         "transfers": 0
       }
@@ -17,7 +17,7 @@
         "airline": "UO",
         "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 7572,
+        "price_twd": 7571,
         "return_date": "2027-01-03",
         "transfers": 0
       }
@@ -27,30 +27,30 @@
     "KHH-MFM": [],
     "KHH-NRT": [
       {
-        "airline": "FD",
+        "airline": "GK",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9677,
-        "return_date": "2027-01-05",
+        "price_twd": 9919,
+        "return_date": "2027-01-07",
         "transfers": 0
       },
       {
-        "airline": "GK",
-        "date": "2027-01-08",
+        "airline": "FD",
+        "date": "2027-01-01",
         "found_at": "",
-        "price_twd": 9489,
-        "return_date": "2027-01-11",
+        "price_twd": 9257,
+        "return_date": "2027-01-08",
         "transfers": 0
       }
     ],
     "KHH-OKA": [
       {
-        "airline": "SL",
+        "airline": "GK",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 12344,
+        "price_twd": 14849,
         "return_date": "2027-01-03",
-        "transfers": 0
+        "transfers": 1
       }
     ],
     "KHH-PUS": [
@@ -58,7 +58,7 @@
         "airline": "UO",
         "date": "2027-01-13",
         "found_at": "",
-        "price_twd": 10713,
+        "price_twd": 10711,
         "return_date": "2027-01-17",
         "transfers": 1
       }
@@ -113,7 +113,7 @@
         "airline": "UO",
         "date": "2027-01-14",
         "found_at": "",
-        "price_twd": 4332,
+        "price_twd": 4499,
         "return_date": "2027-01-17",
         "transfers": 0
       }
@@ -153,7 +153,7 @@
         "airline": "GK",
         "date": "2026-12-31",
         "found_at": "",
-        "price_twd": 9487,
+        "price_twd": 9485,
         "return_date": "2027-01-01",
         "transfers": 0
       },
@@ -197,5 +197,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-30T21:14:53Z"
+  "updated_at": "2026-12-31T03:34:01Z"
 }
