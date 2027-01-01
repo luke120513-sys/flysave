@@ -2,16 +2,7 @@
   "currency": "TWD",
   "routes": {
     "KHH-BKK": [],
-    "KHH-FUK": [
-      {
-        "airline": "IT",
-        "date": "2027-01-01",
-        "found_at": "",
-        "price_twd": 7967,
-        "return_date": "2027-01-06",
-        "transfers": 0
-      }
-    ],
+    "KHH-FUK": [],
     "KHH-HKG": [
       {
         "airline": "UO",
@@ -137,12 +128,12 @@
     ],
     "TPE-ICN": [
       {
-        "airline": "MF",
-        "date": "2027-01-01",
+        "airline": "IT",
+        "date": "2027-01-07",
         "found_at": "",
-        "price_twd": 10153,
-        "return_date": "2027-01-03",
-        "transfers": 1
+        "price_twd": 7388,
+        "return_date": "2027-01-10",
+        "transfers": 0
       },
       {
         "airline": "TR",
@@ -155,11 +146,11 @@
     ],
     "TPE-KIX": [
       {
-        "airline": "AK",
-        "date": "2027-01-15",
+        "airline": "VZ",
+        "date": "2027-01-08",
         "found_at": "",
-        "price_twd": 8316,
-        "return_date": "2027-01-20",
+        "price_twd": 7487,
+        "return_date": "2027-01-10",
         "transfers": 0
       },
       {
@@ -200,10 +191,10 @@
       },
       {
         "airline": "TR",
-        "date": "2027-02-21",
+        "date": "2027-02-22",
         "found_at": "",
-        "price_twd": 7934,
-        "return_date": "2027-02-25",
+        "price_twd": 8534,
+        "return_date": "2027-03-22",
         "transfers": 0
       }
     ],
@@ -245,14 +236,6 @@
     ],
     "TPE-SGN": [
       {
-        "airline": "VJ",
-        "date": "2027-01-01",
-        "found_at": "",
-        "price_twd": 7854,
-        "return_date": "2027-01-08",
-        "transfers": 1
-      },
-      {
         "airline": "CX",
         "date": "2027-02-01",
         "found_at": "",
@@ -262,5 +245,5 @@
       }
     ]
   },
-  "updated_at": "2027-01-01T03:41:36Z"
+  "updated_at": "2027-01-01T15:43:08Z"
 }
