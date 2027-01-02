@@ -53,10 +53,10 @@
       },
       {
         "airline": "GK",
-        "date": "2027-02-11",
+        "date": "2027-02-17",
         "found_at": "",
-        "price_twd": 10350,
-        "return_date": "2027-02-16",
+        "price_twd": 9612,
+        "return_date": "2027-02-24",
         "transfers": 0
       }
     ],
@@ -167,7 +167,7 @@
         "airline": "NX",
         "date": "2027-01-11",
         "found_at": "",
-        "price_twd": 6615,
+        "price_twd": 6725,
         "return_date": "2027-01-19",
         "transfers": 0
       },
@@ -201,10 +201,10 @@
     "TPE-OKA": [
       {
         "airline": "VZ",
-        "date": "2027-01-10",
+        "date": "2027-01-05",
         "found_at": "",
-        "price_twd": 4856,
-        "return_date": "2027-01-15",
+        "price_twd": 5091,
+        "return_date": "2027-01-09",
         "transfers": 0
       },
       {
@@ -236,6 +236,14 @@
     ],
     "TPE-SGN": [
       {
+        "airline": "VJ",
+        "date": "2027-01-15",
+        "found_at": "",
+        "price_twd": 6924,
+        "return_date": "2027-01-18",
+        "transfers": 0
+      },
+      {
         "airline": "CX",
         "date": "2027-02-01",
         "found_at": "",
@@ -245,5 +253,5 @@
       }
     ]
   },
-  "updated_at": "2027-01-01T15:43:08Z"
+  "updated_at": "2027-01-02T03:17:14Z"
 }
